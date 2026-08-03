@@ -1,0 +1,6 @@
+{
+  "log_price_min": 12.206077645517674,
+  "log_price_max": 19.806975107572256,
+  "model_name": "RandomForestRegressor",
+  "sklearn_version": "1.8.0"
+}
