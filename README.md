@@ -1,4 +1,4 @@
-# Ghar Appraisal — House Price Prediction (End-to-End ML Web App)
+# Ghar Appraisal - House Price Prediction (End-to-End ML Web App)
 
 An end-to-end machine learning product: a messy real-world dataset of Indian property
 listings is cleaned and used to train a price-prediction model, which is then served
