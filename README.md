@@ -1,5 +1,11 @@
 # Ghar Appraisal — House Price Prediction (End-to-End ML Web App)
 
+### Team Members 
+* Ahmed Gamal Mahmoud El-Horigy 
+* Ibrahim Ahmed Ibrahim El-Imam
+
+---
+
 An end-to-end machine learning product: a messy real-world dataset of Indian property
 listings is cleaned and used to train a price-prediction model, which is then served
 through a FastAPI backend and a React + TypeScript frontend.
